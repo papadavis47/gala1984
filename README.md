@@ -29,3 +29,7 @@ Use `cargo run --release --locked` for an optimized build. Run `cargo test --loc
 | P | Pause or resume |
 | Enter after game over | Retry the same game |
 | Esc | Return to the menu, or quit from the menu |
+
+## License
+
+Gala 1984 is available under the [MIT License](LICENSE).
